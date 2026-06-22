@@ -1,0 +1,12 @@
+{
+  "what is your name": "I am Robo Assistant, an offline chatbot built by an EC student.",
+  "who created you": "I was created as a Phase 1 student project by an Electronics and Communication student.",
+  "what is ai": "Artificial Intelligence is the simulation of human intelligence by machines, especially computer systems.",
+  "what is machine learning": "Machine Learning is a subset of AI where systems learn from data instead of being explicitly programmed.",
+  "what is python": "Python is a high-level programming language widely used in AI, web development, and automation.",
+  "what is flask": "Flask is a lightweight Python web framework used to build websites and web applications quickly.",
+  "what is an offline chatbot": "An offline chatbot works without an internet connection by storing all its knowledge locally on the device.",
+  "what is esp32": "ESP32 is a low-cost microcontroller with built-in WiFi and Bluetooth, commonly used in embedded and IoT projects.",
+  "what is a microcontroller": "A microcontroller is a compact integrated circuit designed to control electronic devices and embedded systems.",
+  "what is the use of this project": "This project demonstrates an offline question-answering system that can later be expanded into a full hardware robot assistant."
+}
